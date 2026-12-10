@@ -22,7 +22,7 @@ export default function Hero() {
         <div className="order-1 lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:row-span-2">
           <div className="relative aspect-[4/5] w-full overflow-hidden border border-white/10 sm:aspect-[3/4] lg:aspect-[4/5.2]">
             <img
-              src="/Gemini_Generated_Image_4ub0l24ub0l24ub0.png"
+              src="/images/portrait.jpg"
               alt="Portrait of Yash Fodase"
               className="h-full w-full object-cover object-center grayscale-[0.15] contrast-[1.05]"
               loading="eager"
