@@ -10,7 +10,7 @@ interface Project {
   tags: string[];
   github?: string;
   liveDemo?: string;
-  preview: 'event' | 'portfolio' | 'tasknova' | 'soon';
+  preview: 'event' | 'portfolio' | 'tasknova' | 'glasscalc' | 'soon';
 }
 
 const PROJECTS: Project[] = [
@@ -33,6 +33,16 @@ const PROJECTS: Project[] = [
     liveDemo: 'https://lnkd.in/dQZgbFwr',
     preview: 'tasknova',
   },
+  {
+  index: '03',
+  title: 'GLASSCALC',
+  tagline: 'Calculate with Style.',
+  description:
+    'A modern calculator featuring a premium glassmorphism interface, blue and purple gradients, and an intuitive layout for everyday calculations.',
+  tags: ['Web', 'Glassmorphism', 'UI Design'],
+  liveDemo: 'https://yashfodase.github.io/GLASSCALC/',
+  preview: 'glasscalc',
+},
 ];
 
 function Preview({ kind }: { kind: Project['preview'] }) {
@@ -88,7 +98,17 @@ function Preview({ kind }: { kind: Project['preview'] }) {
       </div>
     );
   }
-
+if (kind === 'glasscalc') {
+  return (
+    <div className="relative h-full w-full overflow-hidden bg-ink-850">
+      <img
+        src="/images/glasscalc.web.png"
+        alt="GLASSCALC modern glassmorphism calculator"
+        className="h-full w-full object-contain"
+      />
+    </div>
+  );
+}
   return (
     <div className="relative grid h-full w-full place-items-center overflow-hidden bg-ink-850">
       <div className="absolute inset-0 opacity-30">
